@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pongal Celebration Wishes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>🌾 Happy Pongal 🌾</h1>
+
+    <p class="preview">
+        Celebrating Pongal with <span id="liveName">Friend</span>
+    </p>
+
+    <input 
+        type="text" 
+        id="userName" 
+        placeholder="Enter your name"
+        oninput="updateName()"
+    >
+
+    <button onclick="showWish()">Get Wishes</button>
+
+    <div id="wishMessage"></div>
+
+    <div class="footer">
+        💛 Warm wishes by <strong>Dhivakar</strong>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

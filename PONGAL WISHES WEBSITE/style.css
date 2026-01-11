@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to right, #fbc531, #e84118);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background: #fff8e1;
+    padding: 30px;
+    border-radius: 20px;
+    width: 370px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #d35400;
+}
+
+.preview {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #7e5109;
+}
+
+#liveName {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 25px;
+    background: #e67e22;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#wishMessage {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #6e2c00;
+    font-weight: bold;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #873600;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
